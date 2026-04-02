@@ -1,0 +1,3 @@
+C:/Users/micha/CLionProjects/To_Do_List_REST_API/cmake-build-debug/CMakeFiles/todo_server.dir
+C:/Users/micha/CLionProjects/To_Do_List_REST_API/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/micha/CLionProjects/To_Do_List_REST_API/cmake-build-debug/CMakeFiles/rebuild_cache.dir
